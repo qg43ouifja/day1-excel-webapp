@@ -1,0 +1,130 @@
+.bar {
+  display: flex;
+  align-items: flex-end;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.searchWrap {
+  position: relative;
+  flex: 1;
+  min-width: 200px;
+  max-width: 340px;
+}
+
+.searchIcon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #7e7e7e;
+  pointer-events: none;
+}
+
+.searchInput {
+  width: 100%;
+  height: 40px;
+  padding: 0 36px 0 40px;
+  border: 1px solid #f2f2f2;
+  border-radius: 4px;
+  font-size: 14px;
+  color: #25282b;
+  font-family: 'Inter', sans-serif;
+  background: #ffffff;
+  transition: border-color 0.15s;
+  outline: none;
+}
+
+.searchInput:focus {
+  border-color: #e60000;
+}
+
+.searchInput::placeholder {
+  color: #bebebe;
+}
+
+.clearBtn {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #7e7e7e;
+  font-size: 18px;
+  line-height: 1;
+  padding: 2px;
+}
+
+.clearBtn:hover {
+  color: #e60000;
+}
+
+.filters {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.filterWrap {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.filterLabel {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #7e7e7e;
+}
+
+.filterSelect {
+  height: 40px;
+  padding: 0 12px;
+  border: 1px solid #f2f2f2;
+  border-radius: 4px;
+  font-size: 13px;
+  color: #25282b;
+  font-family: 'Inter', sans-serif;
+  background: #ffffff;
+  cursor: pointer;
+  min-width: 120px;
+  max-width: 200px;
+  transition: border-color 0.15s;
+  outline: none;
+}
+
+.filterSelect:focus {
+  border-color: #e60000;
+}
+
+.filterSelect.active {
+  border-color: #e60000;
+  color: #e60000;
+  font-weight: 600;
+}
+
+.resetBtn {
+  height: 40px;
+  padding: 0 16px;
+  background: none;
+  border: 1px solid #e60000;
+  border-radius: 60px;
+  color: #e60000;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: 'Inter', sans-serif;
+  transition: all 0.15s;
+  white-space: nowrap;
+  align-self: flex-end;
+}
+
+.resetBtn:hover {
+  background: #e60000;
+  color: #ffffff;
+}
